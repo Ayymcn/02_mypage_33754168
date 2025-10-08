@@ -57,8 +57,9 @@ http.createServer(function(req, res) {
     
     // requested url
     console.log(`Requested URL: ${req.url}`);
+    // checking some informations
     // console.log(req);
-    
+
     // --- ROUTING LOGIC ---
     if (req.url === '/') {
         // 1. main page path
