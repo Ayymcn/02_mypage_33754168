@@ -32,6 +32,7 @@ const myPageHtml = `
     <h2>Student ID: 33754168</h2>
     <p>This is my first Node.js web server application!</p>
     <p>I enjoy watching football and I'm currently studying Computer Science.</p>
+    <p>Tic Tac extra paragraph, let's see if it is going to change</p>
 </body>
 </html>
 `;
@@ -72,7 +73,7 @@ http.createServer(function(req, res) {
         res.end(aboutPageHtml);
         
     }  else {
-        // 4. rest non-existing pages
+        // 3. rest non-existing pages
         res.writeHead(404, { "Content-Type": "text/plain" });
         res.end("404 Not Found. Use / or /about");
     }
