@@ -31,6 +31,7 @@ const myPageHtml = `
     <h1>Hello, I am Aymen Hamdaoui</h1>
     <h2>Student ID: 33754168</h2>
     <p>This is my first Node.js web server application!</p>
+    <p>To see my second page, modify the path by adding "/about"</p>
     <p>I enjoy watching football and I'm currently studying Computer Science.</p>
     <p>Tic Tac extra paragraph, let's see if it is going to change</p>
 </body>
@@ -67,12 +68,12 @@ http.createServer(function(req, res) {
         res.writeHead(200, { "Content-Type": "text/html" });
         res.end(myPageHtml);
         
-    } else if (req.url === '/about') {
+    }  else if (req.url === '/about') {
         // 2. about page path
         res.writeHead(200, { "Content-Type": "text/html" });
         res.end(aboutPageHtml);
         
-    }  else {
+    } else {
         // 3. rest non-existing pages
         res.writeHead(404, { "Content-Type": "text/plain" });
         res.end("404 Not Found. Use / or /about");
